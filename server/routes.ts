@@ -15,7 +15,7 @@ function makeMove(board: GameBoard, col: number, player: number): { success: boo
   
   for (let row = 5; row >= 0; row--) {
     if (board[row][col] === 0) {
-      board[row][col] = player;
+      board[row][col] = player as 1 | 2;
       return { success: true, row };
     }
   }

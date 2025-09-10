@@ -52,6 +52,7 @@ export class MemStorage implements IStorage {
   async createGameRoom(insertGameRoom: InsertGameRoom): Promise<GameRoom> {
     const gameRoom: GameRoom = {
       ...insertGameRoom,
+      status: insertGameRoom.status || "waiting",
       createdAt: new Date(),
       updatedAt: new Date(),
     };
